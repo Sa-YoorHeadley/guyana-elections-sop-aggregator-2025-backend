@@ -1,0 +1,4010 @@
+{
+  "count": 286,
+  "lastUpdated": "2025-09-02T21:07:52.189Z",
+  "sops": [
+    {
+      "sopId": "Division #",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Polling Station Name",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "332233A",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "West Dem. Secondary",
+      "votes": {
+        "APNU": 3,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 205,
+        "WIN": 11
+      }
+    },
+    {
+      "sopId": "322122A (ii)",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Health Centre",
+      "votes": {
+        "APNU": 14,
+        "AFC": 2,
+        "FGM": 2,
+        "ALP": 1,
+        "PPP": 97,
+        "WIN": 25
+      }
+    },
+    {
+      "sopId": "322131B(i) A-M",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Future Minds Nursery",
+      "votes": {
+        "APNU": 5,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 94,
+        "WIN": 27
+      }
+    },
+    {
+      "sopId": "322131A",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Future Minds Nursery",
+      "votes": {
+        "APNU": 17,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 4,
+        "PPP": 107,
+        "WIN": 40
+      }
+    },
+    {
+      "sopId": "322131B[N-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Future Minds Nursery",
+      "votes": {
+        "APNU": 4,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 117,
+        "WIN": 32
+      }
+    },
+    {
+      "sopId": "322141B",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Greenwich Park Primary",
+      "votes": {
+        "APNU": 5,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 171,
+        "WIN": 26
+      }
+    },
+    {
+      "sopId": "322225D[A-J]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Uitvlugt Secondary",
+      "votes": {
+        "APNU": 53,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 58,
+        "WIN": 35
+      }
+    },
+    {
+      "sopId": "322225D[K-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Uitvlugt Secondary",
+      "votes": {
+        "APNU": 46,
+        "AFC": 1,
+        "FGM": 3,
+        "ALP": 1,
+        "PPP": 61,
+        "WIN": 29
+      }
+    },
+    {
+      "sopId": "322225E[A-H]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Uitvlugt Secondary",
+      "votes": {
+        "APNU": 111,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 5,
+        "PPP": 31,
+        "WIN": 84
+      }
+    },
+    {
+      "sopId": "322225E[I-Y]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Uitvlugt Secondary",
+      "votes": {
+        "APNU": 88,
+        "AFC": 3,
+        "FGM": 1,
+        "ALP": 2,
+        "PPP": 35,
+        "WIN": 55
+      }
+    },
+    {
+      "sopId": "322225F[A-K]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Uitvlugt Primary",
+      "votes": {
+        "APNU": 18,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 186,
+        "WIN": 35
+      }
+    },
+    {
+      "sopId": "322225F[L-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Uitvlugt Primary",
+      "votes": {
+        "APNU": 14,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 186,
+        "WIN": 41
+      }
+    },
+    {
+      "sopId": "322225G[A-Y]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Uitvlugt Primary",
+      "votes": {
+        "APNU": 12,
+        "AFC": 5,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 145,
+        "WIN": 48
+      }
+    },
+    {
+      "sopId": "322225A[A-M]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Uitvlugt Comm. Centre",
+      "votes": {
+        "APNU": 3,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 192,
+        "WIN": 20
+      }
+    },
+    {
+      "sopId": "322225A[N-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Uitvlugt Comm. Centre",
+      "votes": {
+        "APNU": 2,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 168,
+        "WIN": 9
+      }
+    },
+    {
+      "sopId": "322225A[N-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Uitvlugt Comm. Centre",
+      "votes": {
+        "APNU": 6,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 153,
+        "WIN": 5
+      }
+    },
+    {
+      "sopId": "322225C[A-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Uitvlugt Comm. Centre",
+      "votes": {
+        "APNU": 1,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 183,
+        "WIN": 16
+      }
+    },
+    {
+      "sopId": "322233B",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Tech",
+      "votes": {
+        "APNU": 5,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 101,
+        "WIN": 10
+      }
+    },
+    {
+      "sopId": "322232A[A-Y]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Tech",
+      "votes": {
+        "APNU": 12,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 114,
+        "WIN": 18
+      }
+    },
+    {
+      "sopId": "322233A[A-M]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Tech",
+      "votes": {
+        "APNU": 3,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 203,
+        "WIN": 11
+      }
+    },
+    {
+      "sopId": "322233A[N-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Tech",
+      "votes": {
+        "APNU": 2,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 219,
+        "WIN": 13
+      }
+    },
+    {
+      "sopId": "322233D (ii)",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Secondary",
+      "votes": {
+        "APNU": 26,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 179,
+        "WIN": 19
+      }
+    },
+    {
+      "sopId": "",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Secondary",
+      "votes": {
+        "APNU": 7,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 227,
+        "WIN": 38
+      }
+    },
+    {
+      "sopId": "",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Secondary",
+      "votes": {
+        "APNU": 7,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 139,
+        "WIN": 28
+      }
+    },
+    {
+      "sopId": "",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Secondary",
+      "votes": {
+        "APNU": 11,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 144,
+        "WIN": 19
+      }
+    },
+    {
+      "sopId": "322233C[A-K]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Secondary",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "322233C[L-Y]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Secondary",
+      "votes": {
+        "APNU": 3,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 192,
+        "WIN": 19
+      }
+    },
+    {
+      "sopId": "322233D[A-H]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Secondary",
+      "votes": {
+        "APNU": 29,
+        "AFC": 1,
+        "FGM": 1,
+        "ALP": 1,
+        "PPP": 179,
+        "WIN": 28
+      }
+    },
+    {
+      "sopId": "322232B(I)",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Primary",
+      "votes": {
+        "APNU": 11,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 136,
+        "WIN": 13
+      }
+    },
+    {
+      "sopId": "322232C",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Primary",
+      "votes": {
+        "APNU": 4,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 91,
+        "WIN": 24
+      }
+    },
+    {
+      "sopId": "322232D(i)",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Leonora Primary",
+      "votes": {
+        "APNU": 11,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 135,
+        "WIN": 14
+      }
+    },
+    {
+      "sopId": "322224B",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Zeeburg Secondary",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 183,
+        "WIN": 22
+      }
+    },
+    {
+      "sopId": "322224A (N-Z)",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Zeeburg Secondary",
+      "votes": {
+        "APNU": 5,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 181,
+        "WIN": 13
+      }
+    },
+    {
+      "sopId": "322224A[A-M]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Zeeburg Secondary",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 176,
+        "WIN": 9
+      }
+    },
+    {
+      "sopId": "322142E (i)",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Philadelphia Nursery",
+      "votes": {
+        "APNU": 2,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 136,
+        "WIN": 11
+      }
+    },
+    {
+      "sopId": "322142E (ii)",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Philadelphia Nursery",
+      "votes": {
+        "APNU": 5,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 137,
+        "WIN": 21
+      }
+    },
+    {
+      "sopId": "322141A (i)",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Vergendegen Secondary",
+      "votes": {
+        "APNU": 25,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 109,
+        "WIN": 50
+      }
+    },
+    {
+      "sopId": "322142A[M-Y]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Vergendegen Secondary",
+      "votes": {
+        "APNU": 29,
+        "AFC": 1,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 123,
+        "WIN": 26
+      }
+    },
+    {
+      "sopId": "322141C (i)",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Vergendegen Secondary",
+      "votes": {
+        "APNU": 33,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 38,
+        "WIN": 63
+      }
+    },
+    {
+      "sopId": "322141D",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Vergendegen Secondary",
+      "votes": {
+        "APNU": 37,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 114,
+        "WIN": 68
+      }
+    },
+    {
+      "sopId": "322142C (l-z)",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Vergendegen Secondary",
+      "votes": {
+        "APNU": 36,
+        "AFC": 1,
+        "FGM": 1,
+        "ALP": 1,
+        "PPP": 24,
+        "WIN": 46
+      }
+    },
+    {
+      "sopId": "322221G[A-B]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Tuschen Primary",
+      "votes": {
+        "APNU": 14,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 181,
+        "WIN": 45
+      }
+    },
+    {
+      "sopId": "322221G[B-F]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Tuschen Primary",
+      "votes": {
+        "APNU": 24,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 149,
+        "WIN": 69
+      }
+    },
+    {
+      "sopId": "322221G[F-J]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Tuschen Primary",
+      "votes": {
+        "APNU": 36,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 1,
+        "PPP": 137,
+        "WIN": 48
+      }
+    },
+    {
+      "sopId": "322221G[J-M]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Tuschen Primary",
+      "votes": {
+        "APNU": 14,
+        "AFC": 1,
+        "FGM": 1,
+        "ALP": 1,
+        "PPP": 185,
+        "WIN": 40
+      }
+    },
+    {
+      "sopId": "322221G[M-P]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Tuschen Primary",
+      "votes": {
+        "APNU": 17,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 172,
+        "WIN": 54
+      }
+    },
+    {
+      "sopId": "322221G[P-R]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Tuschen Primary",
+      "votes": {
+        "APNU": 14,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 225,
+        "WIN": 27
+      }
+    },
+    {
+      "sopId": "322221G[R-S]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Tuschen Primary",
+      "votes": {
+        "APNU": 6,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 198,
+        "WIN": 32
+      }
+    },
+    {
+      "sopId": "322221G[S-Y]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Tuschen Primary",
+      "votes": {
+        "APNU": 24,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 155,
+        "WIN": 47
+      }
+    },
+    {
+      "sopId": "322122E[A-L]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Nursery",
+      "votes": {
+        "APNU": 11,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 1,
+        "PPP": 155,
+        "WIN": 52
+      }
+    },
+    {
+      "sopId": "322122E[M-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Nursery",
+      "votes": {
+        "APNU": 4,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 142,
+        "WIN": 49
+      }
+    },
+    {
+      "sopId": "322122F[A-H]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Salem Primary",
+      "votes": {
+        "APNU": 25,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 61,
+        "WIN": 81
+      }
+    },
+    {
+      "sopId": "322122F[I-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Salem Primary",
+      "votes": {
+        "APNU": 15,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 75,
+        "WIN": 75
+      }
+    },
+    {
+      "sopId": "322122D[A-H]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Salem Primary",
+      "votes": {
+        "APNU": 15,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 167,
+        "WIN": 53
+      }
+    },
+    {
+      "sopId": "322122D[H-P]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Salem Primary",
+      "votes": {
+        "APNU": 8,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 196,
+        "WIN": 45
+      }
+    },
+    {
+      "sopId": "322122D[P-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Salem Primary",
+      "votes": {
+        "APNU": 10,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 178,
+        "WIN": 47
+      }
+    },
+    {
+      "sopId": "322122B[A-MC]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Secondary",
+      "votes": {
+        "APNU": 7,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 152,
+        "WIN": 81
+      }
+    },
+    {
+      "sopId": "322122B[MD-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Secondary",
+      "votes": {
+        "APNU": 4,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 182,
+        "WIN": 53
+      }
+    },
+    {
+      "sopId": "322122C[A-L]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Secondary",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "322122C[M-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Secondary",
+      "votes": {
+        "APNU": 20,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 114,
+        "WIN": 56
+      }
+    },
+    {
+      "sopId": "322122A[A-L]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Health Centre",
+      "votes": {
+        "APNU": 20,
+        "AFC": 2,
+        "FGM": 1,
+        "ALP": 6,
+        "PPP": 87,
+        "WIN": 42
+      }
+    },
+    {
+      "sopId": "322122A[M-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Health Centre",
+      "votes": {
+        "APNU": 14,
+        "AFC": 2,
+        "FGM": 2,
+        "ALP": 1,
+        "PPP": 97,
+        "WIN": 25
+      }
+    },
+    {
+      "sopId": "322122G[A-M]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Backdam Primary",
+      "votes": {
+        "APNU": 3,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 210,
+        "WIN": 25
+      }
+    },
+    {
+      "sopId": "322122G[N-Z]",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Parika Backdam Primary",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 188,
+        "WIN": 25
+      }
+    },
+    {
+      "sopId": "",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "Totals",
+      "votes": {
+        "APNU": 1010,
+        "AFC": 43,
+        "FGM": 18,
+        "ALP": 61,
+        "PPP": 8875,
+        "WIN": 2192
+      }
+    },
+    {
+      "sopId": "",
+      "region": "3",
+      "regionName": "Essequibo Islands/West Demerara",
+      "station": "",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "Division #",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Polling Station Name",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "413612D",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Lodge Nursery",
+      "votes": {
+        "APNU": 66,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 20,
+        "WIN": 48
+      }
+    },
+    {
+      "sopId": "412232A",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Providence Stadium",
+      "votes": {
+        "APNU": 26,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 145,
+        "WIN": 31
+      }
+    },
+    {
+      "sopId": "412232A (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Providence Stadium",
+      "votes": {
+        "APNU": 13,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 135,
+        "WIN": 46
+      }
+    },
+    {
+      "sopId": "412232B",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Providence Stadium",
+      "votes": {
+        "APNU": 1,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 13,
+        "WIN": 5
+      }
+    },
+    {
+      "sopId": "413411C (i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Tucville Primary",
+      "votes": {
+        "APNU": 81,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 4,
+        "PPP": 7,
+        "WIN": 42
+      }
+    },
+    {
+      "sopId": "413212F (M-z)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "FE Pollard Primary",
+      "votes": {
+        "APNU": 24,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 90,
+        "WIN": 21
+      }
+    },
+    {
+      "sopId": "413212B",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "FE Pollard Primary",
+      "votes": {
+        "APNU": 66,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 4,
+        "PPP": 46,
+        "WIN": 34
+      }
+    },
+    {
+      "sopId": "421122B",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Strathspey Primary",
+      "votes": {
+        "APNU": 22,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 171,
+        "WIN": 35
+      }
+    },
+    {
+      "sopId": "421122B",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Strathspey Primary",
+      "votes": {
+        "APNU": 12,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 135,
+        "WIN": 25
+      }
+    },
+    {
+      "sopId": "421122B (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Strathspey Primary",
+      "votes": {
+        "APNU": 18,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 156,
+        "WIN": 29
+      }
+    },
+    {
+      "sopId": "413432A(i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "South Ruimveldt Secondary",
+      "votes": {
+        "APNU": 74,
+        "AFC": 4,
+        "FGM": 1,
+        "ALP": 3,
+        "PPP": 15,
+        "WIN": 53
+      }
+    },
+    {
+      "sopId": "413432A(ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "South Ruimveldt Secondary",
+      "votes": {
+        "APNU": 84,
+        "AFC": 3,
+        "FGM": 1,
+        "ALP": 7,
+        "PPP": 35,
+        "WIN": 40
+      }
+    },
+    {
+      "sopId": "413432A(iii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "South Ruimveldt Secondary",
+      "votes": {
+        "APNU": 63,
+        "AFC": 4,
+        "FGM": 0,
+        "ALP": 6,
+        "PPP": 28,
+        "WIN": 25
+      }
+    },
+    {
+      "sopId": "413432B(i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "South Ruimveldt Secondary",
+      "votes": {
+        "APNU": 70,
+        "AFC": 2,
+        "FGM": 1,
+        "ALP": 6,
+        "PPP": 18,
+        "WIN": 53
+      }
+    },
+    {
+      "sopId": "413432B(ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "South Ruimveldt Secondary",
+      "votes": {
+        "APNU": 74,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 10,
+        "PPP": 16,
+        "WIN": 44
+      }
+    },
+    {
+      "sopId": "413432C",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "South Ruimveldt Secondary",
+      "votes": {
+        "APNU": 65,
+        "AFC": 7,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 22,
+        "WIN": 56
+      }
+    },
+    {
+      "sopId": "421129I(a-w)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Bladen Hall Multi",
+      "votes": {
+        "APNU": 6,
+        "AFC": 3,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 5,
+        "WIN": 6
+      }
+    },
+    {
+      "sopId": "421122A(i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Bladen Hall Multi",
+      "votes": {
+        "APNU": 83,
+        "AFC": 3,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 13,
+        "WIN": 51
+      }
+    },
+    {
+      "sopId": "421122C(ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Bladen Hall Multi",
+      "votes": {
+        "APNU": 71,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 87,
+        "WIN": 49
+      }
+    },
+    {
+      "sopId": "421122D(ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Bladen Hall Mutli",
+      "votes": {
+        "APNU": 55,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 40,
+        "WIN": 42
+      }
+    },
+    {
+      "sopId": "413441B",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Sir Leons Lessons",
+      "votes": {
+        "APNU": 67,
+        "AFC": 2,
+        "FGM": 3,
+        "ALP": 1,
+        "PPP": 26,
+        "WIN": 45
+      }
+    },
+    {
+      "sopId": "413441D",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Sir Leons Lessons",
+      "votes": {
+        "APNU": 73,
+        "AFC": 5,
+        "FGM": 2,
+        "ALP": 3,
+        "PPP": 32,
+        "WIN": 41
+      }
+    },
+    {
+      "sopId": "413482D",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "East Ruimveldt Secondary",
+      "votes": {
+        "APNU": 100,
+        "AFC": 4,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 20,
+        "WIN": 59
+      }
+    },
+    {
+      "sopId": "413482E (i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "East Ruimveldt Secondary",
+      "votes": {
+        "APNU": 62,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 14,
+        "WIN": 50
+      }
+    },
+    {
+      "sopId": "413482E (iii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "East Ruimveldt Secondary",
+      "votes": {
+        "APNU": 74,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 13,
+        "WIN": 51
+      }
+    },
+    {
+      "sopId": "414224B (i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Annandale Secondary",
+      "votes": {
+        "APNU": 2,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 154,
+        "WIN": 7
+      }
+    },
+    {
+      "sopId": "414224B (iI)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Annandale Secondary",
+      "votes": {
+        "APNU": 12,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 117,
+        "WIN": 19
+      }
+    },
+    {
+      "sopId": "414224C (Ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Annandale Secondary",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 105,
+        "WIN": 2
+      }
+    },
+    {
+      "sopId": "414224F",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Annandale Secondary",
+      "votes": {
+        "APNU": 5,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 160,
+        "WIN": 23
+      }
+    },
+    {
+      "sopId": "413641f",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Brickdam Secondary",
+      "votes": {
+        "APNU": 83,
+        "AFC": 3,
+        "FGM": 4,
+        "ALP": 5,
+        "PPP": 28,
+        "WIN": 51
+      }
+    },
+    {
+      "sopId": "413642D (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "St Pius Primary",
+      "votes": {
+        "APNU": 65,
+        "AFC": 2,
+        "FGM": 2,
+        "ALP": 2,
+        "PPP": 48,
+        "WIN": 47
+      }
+    },
+    {
+      "sopId": "413641D (i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Liana Nursery",
+      "votes": {
+        "APNU": 87,
+        "AFC": 2,
+        "FGM": 1,
+        "ALP": 4,
+        "PPP": 20,
+        "WIN": 35
+      }
+    },
+    {
+      "sopId": "413641D (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Liana Nursery",
+      "votes": {
+        "APNU": 65,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 20,
+        "WIN": 41
+      }
+    },
+    {
+      "sopId": "414222A (a-h)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Good Hope Secondary",
+      "votes": {
+        "APNU": 16,
+        "AFC": 0,
+        "FGM": 2,
+        "ALP": 3,
+        "PPP": 148,
+        "WIN": 21
+      }
+    },
+    {
+      "sopId": "414222A (i-p)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Good Hope Secondary",
+      "votes": {
+        "APNU": 5,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 183,
+        "WIN": 17
+      }
+    },
+    {
+      "sopId": "414222A",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Good Hope Secondary",
+      "votes": {
+        "APNU": 3,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 4,
+        "PPP": 116,
+        "WIN": 9
+      }
+    },
+    {
+      "sopId": "414222B (iii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Good Hope Secondary",
+      "votes": {
+        "APNU": 3,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 210,
+        "WIN": 18
+      }
+    },
+    {
+      "sopId": "",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Good Hope Secondary",
+      "votes": {
+        "APNU": 3,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 225,
+        "WIN": 16
+      }
+    },
+    {
+      "sopId": "414222B (a-j)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Good Hope Secondary",
+      "votes": {
+        "APNU": 9,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 214,
+        "WIN": 15
+      }
+    },
+    {
+      "sopId": "414222C (a-j)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Good Hope Secondary",
+      "votes": {
+        "APNU": 3,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 182,
+        "WIN": 15
+      }
+    },
+    {
+      "sopId": "414222C (k-p)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Good Hope Secondary",
+      "votes": {
+        "APNU": 3,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 147,
+        "WIN": 18
+      }
+    },
+    {
+      "sopId": "414222C (r-z)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Good Hope Secondary",
+      "votes": {
+        "APNU": 4,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 201,
+        "WIN": 13
+      }
+    },
+    {
+      "sopId": "413481D",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Alexander Village Nursery",
+      "votes": {
+        "APNU": 83,
+        "AFC": 0,
+        "FGM": 2,
+        "ALP": 2,
+        "PPP": 14,
+        "WIN": 42
+      }
+    },
+    {
+      "sopId": "413481",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Alexander Village Nursery",
+      "votes": {
+        "APNU": 81,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 31,
+        "WIN": 46
+      }
+    },
+    {
+      "sopId": "413481C(ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Alexander Village Nursery",
+      "votes": {
+        "APNU": 97,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 40,
+        "WIN": 67
+      }
+    },
+    {
+      "sopId": "413513C (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Houston Playfield",
+      "votes": {
+        "APNU": 27,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 101,
+        "WIN": 14
+      }
+    },
+    {
+      "sopId": "413513C (i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Houston Playfield",
+      "votes": {
+        "APNU": 39,
+        "AFC": 1,
+        "FGM": 2,
+        "ALP": 5,
+        "PPP": 62,
+        "WIN": 31
+      }
+    },
+    {
+      "sopId": "413513b (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Houston Playfield",
+      "votes": {
+        "APNU": 6,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 98,
+        "WIN": 14
+      }
+    },
+    {
+      "sopId": "",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "West Ruimveldt Primary",
+      "votes": {
+        "APNU": 46,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 3,
+        "PPP": 99,
+        "WIN": 36
+      }
+    },
+    {
+      "sopId": "413481A(a-l)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "West Ruimveldt Primary",
+      "votes": {
+        "APNU": 47,
+        "AFC": 1,
+        "FGM": 2,
+        "ALP": 1,
+        "PPP": 56,
+        "WIN": 56
+      }
+    },
+    {
+      "sopId": "413513A (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Houston Nursery",
+      "votes": {
+        "APNU": 15,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 4,
+        "PPP": 52,
+        "WIN": 32
+      }
+    },
+    {
+      "sopId": "413513A (i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Houston Nursery",
+      "votes": {
+        "APNU": 35,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 52,
+        "WIN": 51
+      }
+    },
+    {
+      "sopId": "413512A",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Houston Nursery",
+      "votes": {
+        "APNU": 37,
+        "AFC": 3,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 42,
+        "WIN": 37
+      }
+    },
+    {
+      "sopId": "414211E (i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "BV Secondary",
+      "votes": {
+        "APNU": 90,
+        "AFC": 3,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 20,
+        "WIN": 49
+      }
+    },
+    {
+      "sopId": "414211E (ii) J-z",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "BV Secondary",
+      "votes": {
+        "APNU": 91,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 1,
+        "PPP": 21,
+        "WIN": 52
+      }
+    },
+    {
+      "sopId": "414211F (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "BV Secondary",
+      "votes": {
+        "APNU": 125,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 12,
+        "WIN": 60
+      }
+    },
+    {
+      "sopId": "414211F (i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "BV Secondary",
+      "votes": {
+        "APNU": 118,
+        "AFC": 4,
+        "FGM": 0,
+        "ALP": 4,
+        "PPP": 11,
+        "WIN": 72
+      }
+    },
+    {
+      "sopId": "413472A (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Alexander Village Old Mosque",
+      "votes": {
+        "APNU": 15,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 121,
+        "WIN": 21
+      }
+    },
+    {
+      "sopId": "413472e (i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Alexander Village Old Mosque",
+      "votes": {
+        "APNU": 13,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 84,
+        "WIN": 18
+      }
+    },
+    {
+      "sopId": "413472e (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Alexander Village Old Mosque",
+      "votes": {
+        "APNU": 9,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 94,
+        "WIN": 14
+      }
+    },
+    {
+      "sopId": "413472D",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Alexander Village Old Mosque",
+      "votes": {
+        "APNU": 32,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 116,
+        "WIN": 51
+      }
+    },
+    {
+      "sopId": "413472D",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Alexander Village Old Mosque",
+      "votes": {
+        "APNU": 34,
+        "AFC": 6,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 116,
+        "WIN": 50
+      }
+    },
+    {
+      "sopId": "413511B",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "St Ann Primary",
+      "votes": {
+        "APNU": 68,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 29,
+        "WIN": 51
+      }
+    },
+    {
+      "sopId": "413511C",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "St Ann Primary",
+      "votes": {
+        "APNU": 60,
+        "AFC": 4,
+        "FGM": 1,
+        "ALP": 1,
+        "PPP": 28,
+        "WIN": 49
+      }
+    },
+    {
+      "sopId": "413511d (A-Y)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "St Ann Primary",
+      "votes": {
+        "APNU": 87,
+        "AFC": 2,
+        "FGM": 1,
+        "ALP": 6,
+        "PPP": 40,
+        "WIN": 66
+      }
+    },
+    {
+      "sopId": "413511E",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Agricola Nursery",
+      "votes": {
+        "APNU": 64,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 8,
+        "PPP": 32,
+        "WIN": 82
+      }
+    },
+    {
+      "sopId": "413651H",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Selman Nursery",
+      "votes": {
+        "APNU": 53,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 35,
+        "WIN": 56
+      }
+    },
+    {
+      "sopId": "413651I",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Selman Nursery",
+      "votes": {
+        "APNU": 41,
+        "AFC": 1,
+        "FGM": 1,
+        "ALP": 4,
+        "PPP": 23,
+        "WIN": 46
+      }
+    },
+    {
+      "sopId": "412233E (i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Eccles Nursery",
+      "votes": {
+        "APNU": 41,
+        "AFC": 4,
+        "FGM": 0,
+        "ALP": 9,
+        "PPP": 71,
+        "WIN": 37
+      }
+    },
+    {
+      "sopId": "412233E (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Eccles Nursery",
+      "votes": {
+        "APNU": 43,
+        "AFC": 9,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 90,
+        "WIN": 39
+      }
+    },
+    {
+      "sopId": "412233F",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Eccles Nursery",
+      "votes": {
+        "APNU": 33,
+        "AFC": 2,
+        "FGM": 2,
+        "ALP": 2,
+        "PPP": 129,
+        "WIN": 30
+      }
+    },
+    {
+      "sopId": "413651E (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Albouystown Nursery",
+      "votes": {
+        "APNU": 24,
+        "AFC": 1,
+        "FGM": 2,
+        "ALP": 0,
+        "PPP": 28,
+        "WIN": 34
+      }
+    },
+    {
+      "sopId": "413651D (i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Albouystown Nursery",
+      "votes": {
+        "APNU": 26,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 62,
+        "WIN": 33
+      }
+    },
+    {
+      "sopId": "413651F",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Albouystown Nursery",
+      "votes": {
+        "APNU": 39,
+        "AFC": 1,
+        "FGM": 3,
+        "ALP": 1,
+        "PPP": 35,
+        "WIN": 40
+      }
+    },
+    {
+      "sopId": "414125C(i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Chateau Margot Primary",
+      "votes": {
+        "APNU": 2,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 187,
+        "WIN": 12
+      }
+    },
+    {
+      "sopId": "414125C(ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Chateau Margot Primary",
+      "votes": {
+        "APNU": 3,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 190,
+        "WIN": 15
+      }
+    },
+    {
+      "sopId": "",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Chateau Margot Primary",
+      "votes": {
+        "APNU": 6,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 116,
+        "WIN": 9
+      }
+    },
+    {
+      "sopId": "414125F(i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Chateau Margot Primary",
+      "votes": {
+        "APNU": 1,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 131,
+        "WIN": 3
+      }
+    },
+    {
+      "sopId": "414125D (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Chateau Margot Primary",
+      "votes": {
+        "APNU": 5,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 138,
+        "WIN": 25
+      }
+    },
+    {
+      "sopId": "413651C",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Carmel Secondary",
+      "votes": {
+        "APNU": 30,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 64,
+        "WIN": 28
+      }
+    },
+    {
+      "sopId": "413651C (i)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Carmel Secondary",
+      "votes": {
+        "APNU": 35,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 60,
+        "WIN": 34
+      }
+    },
+    {
+      "sopId": "413651B (ii)",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Carmel Secondary",
+      "votes": {
+        "APNU": 48,
+        "AFC": 4,
+        "FGM": 2,
+        "ALP": 2,
+        "PPP": 118,
+        "WIN": 56
+      }
+    },
+    {
+      "sopId": "411111 [A-Y]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Silver Hill Primary",
+      "votes": {
+        "APNU": 2,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 43,
+        "WIN": 30
+      }
+    },
+    {
+      "sopId": "411114 [A-W]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Silver Hill Primary",
+      "votes": {
+        "APNU": 9,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 118,
+        "WIN": 102
+      }
+    },
+    {
+      "sopId": "411112 [B-S]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Dora Primary",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 9,
+        "WIN": 2
+      }
+    },
+    {
+      "sopId": "411121 [C-W]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Dora Primary",
+      "votes": {
+        "APNU": 1,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 31,
+        "WIN": 13
+      }
+    },
+    {
+      "sopId": "414221A[(A-N)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Mon Repos Primary",
+      "votes": {
+        "APNU": 1,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 1,
+        "PPP": 176,
+        "WIN": 8
+      }
+    },
+    {
+      "sopId": "414221A[(O-Z)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Mon Repos Primary",
+      "votes": {
+        "APNU": 2,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 170,
+        "WIN": 10
+      }
+    },
+    {
+      "sopId": "414221B[(A-L)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Mon Repos Primary",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 119,
+        "WIN": 15
+      }
+    },
+    {
+      "sopId": "414221B[(M-Z)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Mon Repos Primary",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 114,
+        "WIN": 8
+      }
+    },
+    {
+      "sopId": "414221C[(A-M)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Mon Repos Primary",
+      "votes": {
+        "APNU": 1,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 171,
+        "WIN": 19
+      }
+    },
+    {
+      "sopId": "414221C[(N-Y)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Mon Repos Primary",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 156,
+        "WIN": 4
+      }
+    },
+    {
+      "sopId": "414221D[(A-K)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Old Mon Repos Centre",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 126,
+        "WIN": 9
+      }
+    },
+    {
+      "sopId": "414221D[(L-Y)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Old Mon Repos Centre",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 126,
+        "WIN": 7
+      }
+    },
+    {
+      "sopId": "414221E[(A-M)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Mon Repos Nursery",
+      "votes": {
+        "APNU": 2,
+        "AFC": 0,
+        "FGM": 2,
+        "ALP": 0,
+        "PPP": 152,
+        "WIN": 10
+      }
+    },
+    {
+      "sopId": "414221E[(N-Z)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Mon Repos Nursery",
+      "votes": {
+        "APNU": 4,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 157,
+        "WIN": 7
+      }
+    },
+    {
+      "sopId": "414221F[(A-Y)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Mon Repos Nursery",
+      "votes": {
+        "APNU": 2,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 245,
+        "WIN": 26
+      }
+    },
+    {
+      "sopId": "414221G[(A-M)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Mon Repos Nursery",
+      "votes": {
+        "APNU": 2,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 138,
+        "WIN": 13
+      }
+    },
+    {
+      "sopId": "414221G[(N-Y)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Mon Repos Nursery",
+      "votes": {
+        "APNU": 1,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 163,
+        "WIN": 7
+      }
+    },
+    {
+      "sopId": "414121G[(A-Y)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Vryheid’s Lust Primary",
+      "votes": {
+        "APNU": 6,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 100,
+        "WIN": 29
+      }
+    },
+    {
+      "sopId": "414121H[(A-M)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Vryheid’s Lust Primary",
+      "votes": {
+        "APNU": 4,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 96,
+        "WIN": 21
+      }
+    },
+    {
+      "sopId": "414121H[(N-Y)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Vryheid’s Lust Primary",
+      "votes": {
+        "APNU": 10,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 101,
+        "WIN": 22
+      }
+    },
+    {
+      "sopId": "414121I[(A-L)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Vryheid’s Lust Primary",
+      "votes": {
+        "APNU": 44,
+        "AFC": 3,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 100,
+        "WIN": 64
+      }
+    },
+    {
+      "sopId": "414121I[(M-Y)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Vryheid’s Lust Primary",
+      "votes": {
+        "APNU": 57,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 100,
+        "WIN": 78
+      }
+    },
+    {
+      "sopId": "414121J[(A-J)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Vryheid’s Lust Primary",
+      "votes": {
+        "APNU": 50,
+        "AFC": 3,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 76,
+        "WIN": 55
+      }
+    },
+    {
+      "sopId": "414121J[(K-W)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Vryheid’s Lust Primary",
+      "votes": {
+        "APNU": 44,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 92,
+        "WIN": 32
+      }
+    },
+    {
+      "sopId": "414122D[(A-L)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Vryheid’s Lust Primary",
+      "votes": {
+        "APNU": 104,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 61,
+        "WIN": 63
+      }
+    },
+    {
+      "sopId": "414122D[(L-Z)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Vryheid’s Lust Primary",
+      "votes": {
+        "APNU": 92,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 57,
+        "WIN": 80
+      }
+    },
+    {
+      "sopId": "414122E[(A-E)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Vryheid’s Lust Primary",
+      "votes": {
+        "APNU": 71,
+        "AFC": 6,
+        "FGM": 1,
+        "ALP": 9,
+        "PPP": 12,
+        "WIN": 50
+      }
+    },
+    {
+      "sopId": "414122E[(F-M)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Vryheid’s Lust Primary",
+      "votes": {
+        "APNU": 71,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 16,
+        "WIN": 44
+      }
+    },
+    {
+      "sopId": "414122E[(N-Z)]",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Vryheid’s Lust Primary",
+      "votes": {
+        "APNU": 84,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 3,
+        "PPP": 12,
+        "WIN": 44
+      }
+    },
+    {
+      "sopId": "",
+      "region": "4",
+      "regionName": "Demerara-Mahaica",
+      "station": "Totals",
+      "votes": {
+        "APNU": 4131,
+        "AFC": 145,
+        "FGM": 45,
+        "ALP": 203,
+        "PPP": 9465,
+        "WIN": 3778
+      }
+    },
+    {
+      "sopId": "Division #",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Polling Station Name",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "611486b",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Motilall’s Residence",
+      "votes": {
+        "APNU": 11,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 42,
+        "WIN": 10
+      }
+    },
+    {
+      "sopId": "611121 (a-v)",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "SCHEPMOED PRIMARY SCHOOL",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 24,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "611122 (a-w)",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "YOUTH CHOICE BUILDING",
+      "votes": {
+        "APNU": 1,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 1,
+        "PPP": 33,
+        "WIN": 10
+      }
+    },
+    {
+      "sopId": "611122 (g-t)",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "YOUTH CHOICE BUILDING",
+      "votes": {
+        "APNU": 1,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 8,
+        "WIN": 2
+      }
+    },
+    {
+      "sopId": "611212 (c-w)",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "PLEGT ANKER PRIMARY SCHOOL",
+      "votes": {
+        "APNU": 1,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 10,
+        "WIN": 5
+      }
+    },
+    {
+      "sopId": "611221A[B-Y]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Lighttown Primary",
+      "votes": {
+        "APNU": 10,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 34,
+        "WIN": 36
+      }
+    },
+    {
+      "sopId": "611221B[A-W]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Plegt Anker Primary",
+      "votes": {
+        "APNU": 2,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 79,
+        "WIN": 14
+      }
+    },
+    {
+      "sopId": "611222A[A-T]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Natasha Sukram-Fraser Res.",
+      "votes": {
+        "APNU": 10,
+        "AFC": 2,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 40,
+        "WIN": 22
+      }
+    },
+    {
+      "sopId": "611222B[A-W]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Royvan David Res.",
+      "votes": {
+        "APNU": 27,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 48,
+        "WIN": 27
+      }
+    },
+    {
+      "sopId": "611231A[A-K]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Friends Primary",
+      "votes": {
+        "APNU": 19,
+        "AFC": 1,
+        "FGM": 3,
+        "ALP": 0,
+        "PPP": 77,
+        "WIN": 30
+      }
+    },
+    {
+      "sopId": "611231A[L-W]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Friends Primary",
+      "votes": {
+        "APNU": 21,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 95,
+        "WIN": 41
+      }
+    },
+    {
+      "sopId": "611231B[A-T]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Brothers Health Centre",
+      "votes": {
+        "APNU": 4,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 85,
+        "WIN": 17
+      }
+    },
+    {
+      "sopId": "611231C[A-Z]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Nazim Gafur’s Res.",
+      "votes": {
+        "APNU": 1,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 106,
+        "WIN": 6
+      }
+    },
+    {
+      "sopId": "611231D[A-Y]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Rawle Gasey Res.",
+      "votes": {
+        "APNU": 5,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 42,
+        "WIN": 12
+      }
+    },
+    {
+      "sopId": "611232B[A-W]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Edinburgh Comm. Centre",
+      "votes": {
+        "APNU": 18,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 122,
+        "WIN": 31
+      }
+    },
+    {
+      "sopId": "611232C[A-Y]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Edinburgh Primary",
+      "votes": {
+        "APNU": 21,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 122,
+        "WIN": 31
+      }
+    },
+    {
+      "sopId": "611232D[A-W]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Edinburgh Primary",
+      "votes": {
+        "APNU": 48,
+        "AFC": 2,
+        "FGM": 2,
+        "ALP": 1,
+        "PPP": 61,
+        "WIN": 23
+      }
+    },
+    {
+      "sopId": "611422A[A-J]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Smythfield Health Centre",
+      "votes": {
+        "APNU": 40,
+        "AFC": 4,
+        "FGM": 2,
+        "ALP": 5,
+        "PPP": 39,
+        "WIN": 65
+      }
+    },
+    {
+      "sopId": "611471B[A-Y]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Tutorial Academy",
+      "votes": {
+        "APNU": 62,
+        "AFC": 1,
+        "FGM": 1,
+        "ALP": 3,
+        "PPP": 79,
+        "WIN": 52
+      }
+    },
+    {
+      "sopId": "611473C[A-W]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "New Amsterdam Multi",
+      "votes": {
+        "APNU": 66,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 32,
+        "WIN": 44
+      }
+    },
+    {
+      "sopId": "611481A[A-Y]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "NA Home Dept",
+      "votes": {
+        "APNU": 50,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 6,
+        "PPP": 29,
+        "WIN": 50
+      }
+    },
+    {
+      "sopId": "611481B[A-Y]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "NA IA Dept",
+      "votes": {
+        "APNU": 28,
+        "AFC": 3,
+        "FGM": 1,
+        "ALP": 1,
+        "PPP": 56,
+        "WIN": 25
+      }
+    },
+    {
+      "sopId": "611483 [A-Z]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Trinity St Primary",
+      "votes": {
+        "APNU": 17,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 70,
+        "WIN": 17
+      }
+    },
+    {
+      "sopId": "611486A[A-Y]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Viola Nursery",
+      "votes": {
+        "APNU": 26,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 1,
+        "PPP": 38,
+        "WIN": 28
+      }
+    },
+    {
+      "sopId": "611242B[A-K]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Lochaber Primary",
+      "votes": {
+        "APNU": 26,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 109,
+        "WIN": 21
+      }
+    },
+    {
+      "sopId": "611423B[P-Y]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Berbice Educational",
+      "votes": {
+        "APNU": 35,
+        "AFC": 7,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 125,
+        "WIN": 64
+      }
+    },
+    {
+      "sopId": "611432 [A-Y]",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Berbice Educational",
+      "votes": {
+        "APNU": 14,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 56,
+        "WIN": 36
+      }
+    },
+    {
+      "sopId": "",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "Total",
+      "votes": {
+        "APNU": 564,
+        "AFC": 31,
+        "FGM": 13,
+        "ALP": 28,
+        "PPP": 1661,
+        "WIN": 719
+      }
+    },
+    {
+      "sopId": "",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "",
+      "region": "6",
+      "regionName": "East Berbice/Corentyne",
+      "station": "",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "Division #",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "Polling Station Name",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "722231",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "River Front (Tent)",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 7,
+        "WIN": 2
+      }
+    },
+    {
+      "sopId": "722243B (A-I)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "Future Builders Nursery",
+      "votes": {
+        "APNU": 27,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 43,
+        "WIN": 88
+      }
+    },
+    {
+      "sopId": "722243C(A-Y)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "Future Builders Nursery",
+      "votes": {
+        "APNU": 28,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 56,
+        "WIN": 68
+      }
+    },
+    {
+      "sopId": "722232A(W)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "Subrattie Shop",
+      "votes": {
+        "APNU": 1,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 18,
+        "WIN": 19
+      }
+    },
+    {
+      "sopId": "722241B(L-Z)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "St John Primary",
+      "votes": {
+        "APNU": 17,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 54,
+        "WIN": 40
+      }
+    },
+    {
+      "sopId": "722242B (A-F)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "Hill View Nursery",
+      "votes": {
+        "APNU": 35,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 70,
+        "WIN": 72
+      }
+    },
+    {
+      "sopId": "712224 (R-s)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "Skull Point Landing (Tent)",
+      "votes": {
+        "APNU": 1,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 1
+      }
+    },
+    {
+      "sopId": "722233 (A-W)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "St Mary Primary",
+      "votes": {
+        "APNU": 1,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 17,
+        "WIN": 17
+      }
+    },
+    {
+      "sopId": "722244A(A-J)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "Bartica Diverse Learning",
+      "votes": {
+        "APNU": 30,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 29,
+        "WIN": 73
+      }
+    },
+    {
+      "sopId": "722244A(J-W)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "Bartica Diverse Learning",
+      "votes": {
+        "APNU": 32,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 27,
+        "WIN": 57
+      }
+    },
+    {
+      "sopId": "712224 (A-V)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "Mazaruni Prison Sports Club",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 1,
+        "WIN": 6
+      }
+    },
+    {
+      "sopId": "722232B(A-K)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "2 Miles Primary",
+      "votes": {
+        "APNU": 42,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 32,
+        "WIN": 106
+      }
+    },
+    {
+      "sopId": "722232B(KJ-Z)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "2 Miles Primary",
+      "votes": {
+        "APNU": 30,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 39,
+        "WIN": 107
+      }
+    },
+    {
+      "sopId": "722244B(A-K)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "Bartica Secondary",
+      "votes": {
+        "APNU": 35,
+        "AFC": 0,
+        "FGM": 4,
+        "ALP": 0,
+        "PPP": 47,
+        "WIN": 62
+      }
+    },
+    {
+      "sopId": "722244B(K-Y)",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "Bartica Secondary",
+      "votes": {
+        "APNU": 20,
+        "AFC": 1,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 78,
+        "WIN": 83
+      }
+    },
+    {
+      "sopId": "",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "Total",
+      "votes": {
+        "APNU": 299,
+        "AFC": 3,
+        "FGM": 7,
+        "ALP": 0,
+        "PPP": 518,
+        "WIN": 801
+      }
+    },
+    {
+      "sopId": "",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "",
+      "region": "7",
+      "regionName": "Cuyuni/Mazaruni",
+      "station": "",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "Division #",
+      "region": "9",
+      "regionName": "Upper Takatu / Upper Essequibo",
+      "station": "Polling Station Name",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "911172B (e-J)",
+      "region": "9",
+      "regionName": "Upper Takatu / Upper Essequibo",
+      "station": "Tabatinga Nursery",
+      "votes": {
+        "APNU": 4,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 153,
+        "WIN": 94
+      }
+    },
+    {
+      "sopId": "911172B (K-P)",
+      "region": "9",
+      "regionName": "Upper Takatu / Upper Essequibo",
+      "station": "Tabatinga Nursery",
+      "votes": {
+        "APNU": 14,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 127,
+        "WIN": 76
+      }
+    },
+    {
+      "sopId": "911172c(N-Z)",
+      "region": "9",
+      "regionName": "Upper Takatu / Upper Essequibo",
+      "station": "Tabatinga sports complex",
+      "votes": {
+        "APNU": 18,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 105,
+        "WIN": 77
+      }
+    },
+    {
+      "sopId": "911172D (A-I)",
+      "region": "9",
+      "regionName": "Upper Takatu / Upper Essequibo",
+      "station": "Arapaima Primary",
+      "votes": {
+        "APNU": 27,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 90,
+        "WIN": 67
+      }
+    },
+    {
+      "sopId": "911172E[A-Z]",
+      "region": "9",
+      "regionName": "Upper Takatu / Upper Essequibo",
+      "station": "Indigenous Conference Hall",
+      "votes": {
+        "APNU": 21,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 107,
+        "WIN": 61
+      }
+    },
+    {
+      "sopId": "911211 [A-M]",
+      "region": "9",
+      "regionName": "Upper Takatu / Upper Essequibo",
+      "station": "Marakanata Multi",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 17,
+        "WIN": 3
+      }
+    },
+    {
+      "sopId": "911212 [B-J]",
+      "region": "9",
+      "regionName": "Upper Takatu / Upper Essequibo",
+      "station": "Santa Fe Farm Mess Hall",
+      "votes": {
+        "APNU": 0,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 1,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "",
+      "region": "9",
+      "regionName": "Upper Takatu / Upper Essequibo",
+      "station": "Total",
+      "votes": {
+        "APNU": 84,
+        "AFC": 9,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 600,
+        "WIN": 378
+      }
+    },
+    {
+      "sopId": "",
+      "region": "9",
+      "regionName": "Upper Takatu / Upper Essequibo",
+      "station": "",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "Division #",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Polling Station Name",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "012218 (C-W)",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Gold Hill church",
+      "votes": {
+        "APNU": 1,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 4,
+        "WIN": 1
+      }
+    },
+    {
+      "sopId": "012125 (A-Y)",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Watooka Day Primary",
+      "votes": {
+        "APNU": 28,
+        "AFC": 4,
+        "FGM": 1,
+        "ALP": 13,
+        "PPP": 30,
+        "WIN": 41
+      }
+    },
+    {
+      "sopId": "012122B (A-Y)",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Watooka Day Primary",
+      "votes": {
+        "APNU": 43,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 9,
+        "PPP": 25,
+        "WIN": 66
+      }
+    },
+    {
+      "sopId": "012126 [A-W]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Watooka Day Primary",
+      "votes": {
+        "APNU": 39,
+        "AFC": 3,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 34,
+        "WIN": 47
+      }
+    },
+    {
+      "sopId": "012121B (K-Z)",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Mackenzie Primary",
+      "votes": {
+        "APNU": 18,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 12,
+        "PPP": 35,
+        "WIN": 30
+      }
+    },
+    {
+      "sopId": "",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "012121E (i-z)",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Mackenzie High",
+      "votes": {
+        "APNU": 43,
+        "AFC": 3,
+        "FGM": 2,
+        "ALP": 11,
+        "PPP": 31,
+        "WIN": 51
+      }
+    },
+    {
+      "sopId": "012121F (a-z)",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Supervisors Club",
+      "votes": {
+        "APNU": 66,
+        "AFC": 5,
+        "FGM": 1,
+        "ALP": 4,
+        "PPP": 31,
+        "WIN": 59
+      }
+    },
+    {
+      "sopId": "012121G (A-y)",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Supervisors Club",
+      "votes": {
+        "APNU": 43,
+        "AFC": 1,
+        "FGM": 5,
+        "ALP": 9,
+        "PPP": 30,
+        "WIN": 62
+      }
+    },
+    {
+      "sopId": "012224 (A-W)",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Malali Primary",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 41,
+        "WIN": 42
+      }
+    },
+    {
+      "sopId": "012122A[A-I]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Linden Tech",
+      "votes": {
+        "APNU": 36,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 4,
+        "PPP": 23,
+        "WIN": 70
+      }
+    },
+    {
+      "sopId": "012122A[J-Z]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Linden Tech",
+      "votes": {
+        "APNU": 45,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 7,
+        "PPP": 26,
+        "WIN": 56
+      }
+    },
+    {
+      "sopId": "012214 [B-W]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Muritaro Primary",
+      "votes": {
+        "APNU": 1,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 78,
+        "WIN": 61
+      }
+    },
+    {
+      "sopId": "011211 [A-W]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "58 Miles Primary",
+      "votes": {
+        "APNU": 3,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 0,
+        "PPP": 39,
+        "WIN": 35
+      }
+    },
+    {
+      "sopId": "011222 [A-W]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Anarika Primary",
+      "votes": {
+        "APNU": 3,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 27,
+        "WIN": 11
+      }
+    },
+    {
+      "sopId": "012132H[A-J]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "New Silver City Secondary",
+      "votes": {
+        "APNU": 41,
+        "AFC": 1,
+        "FGM": 2,
+        "ALP": 0,
+        "PPP": 11,
+        "WIN": 65
+      }
+    },
+    {
+      "sopId": "012132H[K-Z]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "New Silver City Secondary",
+      "votes": {
+        "APNU": 36,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 2,
+        "PPP": 16,
+        "WIN": 46
+      }
+    },
+    {
+      "sopId": "012132I[A-H]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "New Silver City Secondary",
+      "votes": {
+        "APNU": 37,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 5,
+        "PPP": 14,
+        "WIN": 78
+      }
+    },
+    {
+      "sopId": "012133I[A-H]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Wismar Hill Primary",
+      "votes": {
+        "APNU": 74,
+        "AFC": 3,
+        "FGM": 1,
+        "ALP": 10,
+        "PPP": 21,
+        "WIN": 87
+      }
+    },
+    {
+      "sopId": "012133I[I-Y]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Wismar Hill Primary",
+      "votes": {
+        "APNU": 80,
+        "AFC": 2,
+        "FGM": 1,
+        "ALP": 14,
+        "PPP": 20,
+        "WIN": 105
+      }
+    },
+    {
+      "sopId": "012133K[A-W]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "New Silver City Secondary",
+      "votes": {
+        "APNU": 17,
+        "AFC": 1,
+        "FGM": 1,
+        "ALP": 2,
+        "PPP": 9,
+        "WIN": 50
+      }
+    },
+    {
+      "sopId": "012134A[I-W]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Canvas City Nursery",
+      "votes": {
+        "APNU": 52,
+        "AFC": 1,
+        "FGM": 1,
+        "ALP": 2,
+        "PPP": 31,
+        "WIN": 133
+      }
+    },
+    {
+      "sopId": "012134C[A-Y]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "New Silver City Secondary",
+      "votes": {
+        "APNU": 72,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 4,
+        "PPP": 4,
+        "WIN": 86
+      }
+    },
+    {
+      "sopId": "012216 [S-S]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "New Silver City Secondary",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 1
+      }
+    },
+    {
+      "sopId": "012136B[A-D]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Wisburg Secondary",
+      "votes": {
+        "APNU": 76,
+        "AFC": 3,
+        "FGM": 2,
+        "ALP": 8,
+        "PPP": 25,
+        "WIN": 86
+      }
+    },
+    {
+      "sopId": "012136B[E-I]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Wisburg Secondary",
+      "votes": {
+        "APNU": 65,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 7,
+        "PPP": 31,
+        "WIN": 101
+      }
+    },
+    {
+      "sopId": "012136B[J-O]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Wisburg Secondary",
+      "votes": {
+        "APNU": 71,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 7,
+        "PPP": 17,
+        "WIN": 95
+      }
+    },
+    {
+      "sopId": "012136B[P-Y]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Wisburg Secondary",
+      "votes": {
+        "APNU": 62,
+        "AFC": 3,
+        "FGM": 1,
+        "ALP": 6,
+        "PPP": 21,
+        "WIN": 85
+      }
+    },
+    {
+      "sopId": "012311 [A-W]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Mabura Primary",
+      "votes": {
+        "APNU": 2,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 1,
+        "PPP": 19,
+        "WIN": 20
+      }
+    },
+    {
+      "sopId": "012111F[A-E ]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Linden Foundation",
+      "votes": {
+        "APNU": 78,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 9,
+        "PPP": 25,
+        "WIN": 86
+      }
+    },
+    {
+      "sopId": "012111F[F-MD]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Linden Foundation",
+      "votes": {
+        "APNU": 78,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 11,
+        "PPP": 36,
+        "WIN": 100
+      }
+    },
+    {
+      "sopId": "012111F[ME-Y]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Linden Foundation",
+      "votes": {
+        "APNU": 63,
+        "AFC": 4,
+        "FGM": 2,
+        "ALP": 7,
+        "PPP": 33,
+        "WIN": 79
+      }
+    },
+    {
+      "sopId": "012111G[A-CO ]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Linden Foundation",
+      "votes": {
+        "APNU": 76,
+        "AFC": 4,
+        "FGM": 1,
+        "ALP": 13,
+        "PPP": 32,
+        "WIN": 100
+      }
+    },
+    {
+      "sopId": "012111G[CP-I]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Linden Foundation",
+      "votes": {
+        "APNU": 64,
+        "AFC": 0,
+        "FGM": 1,
+        "ALP": 13,
+        "PPP": 34,
+        "WIN": 104
+      }
+    },
+    {
+      "sopId": "012111G[J-P]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Linden Foundation",
+      "votes": {
+        "APNU": 68,
+        "AFC": 8,
+        "FGM": 0,
+        "ALP": 14,
+        "PPP": 29,
+        "WIN": 84
+      }
+    },
+    {
+      "sopId": "012111G[Q-Y]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Linden Foundation",
+      "votes": {
+        "APNU": 54,
+        "AFC": 6,
+        "FGM": 1,
+        "ALP": 18,
+        "PPP": 36,
+        "WIN": 96
+      }
+    },
+    {
+      "sopId": "012111A[A-D]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Linden Foundation",
+      "votes": {
+        "APNU": 52,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 4,
+        "PPP": 24,
+        "WIN": 75
+      }
+    },
+    {
+      "sopId": "012111A[E-M]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Linden Foundation",
+      "votes": {
+        "APNU": 63,
+        "AFC": 1,
+        "FGM": 0,
+        "ALP": 12,
+        "PPP": 22,
+        "WIN": 74
+      }
+    },
+    {
+      "sopId": "012111A[N-Y]",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Linden Foundation",
+      "votes": {
+        "APNU": 52,
+        "AFC": 2,
+        "FGM": 0,
+        "ALP": 6,
+        "PPP": 26,
+        "WIN": 101
+      }
+    },
+    {
+      "sopId": "",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "Totals",
+      "votes": {
+        "APNU": 1702,
+        "AFC": 67,
+        "FGM": 28,
+        "ALP": 246,
+        "PPP": 990,
+        "WIN": 2569
+      }
+    },
+    {
+      "sopId": "",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    },
+    {
+      "sopId": "",
+      "region": "10",
+      "regionName": "Upper Demerara / Berbice",
+      "station": "",
+      "votes": {
+        "APNU": 0,
+        "AFC": 0,
+        "FGM": 0,
+        "ALP": 0,
+        "PPP": 0,
+        "WIN": 0
+      }
+    }
+  ]
+}
